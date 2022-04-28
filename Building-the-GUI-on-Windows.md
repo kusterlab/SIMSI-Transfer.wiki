@@ -1,6 +1,9 @@
 ## Create a conda environment
 
-Try importing `conda_environment.yml` in the Anaconda environment tab.
+Import `conda_environment.yml` in the Anaconda environment tab, or run
+```
+conda env create -f conda_environment.yml
+```
 
 If that does not work, try the following:
 
